@@ -74,35 +74,25 @@
       </div>
     </div>
 
-    <!-- Website before/after. Swap each placeholder span for an <img>, e.g.
-         <img src="ypyc-before-1.jpg" width="1280" height="800" loading="lazy" alt="..."> -->
+    <!-- Website before/after slider. Both images are 1600×800 so they line up. -->
     <div class="cat">
       <h3>YPYC website</h3>
-      <div class="ba-sites" role="group" aria-label="Website before and after">
-        <figure class="ba-site">
-          <span class="tag">Before</span>
-          <div class="ba-shots">
-            <div class="site-shot"><span>[PLACEHOLDER] YPYC before image 1</span></div>
-            <div class="site-shot"><span>[PLACEHOLDER] YPYC before image 2</span></div>
-          </div>
-          <figcaption>Before: no website</figcaption>
-        </figure>
-        <figure class="ba-site after">
-          <span class="tag">After</span>
-          <div class="ba-shots">
-            <div class="site-shot"><span>[PLACEHOLDER] YPYC after image 1</span></div>
-            <div class="site-shot"><span>[PLACEHOLDER] YPYC after image 2</span></div>
-          </div>
-          <figcaption>After: live in [PLACEHOLDER] days</figcaption>
-        </figure>
+      <div class="ba-slider" style="--pos:50%">
+        <img src="ypyc-after.jpg" width="1600" height="800" loading="lazy" alt="YPYC website after the Refyne redesign">
+        <img class="ba-before" src="ypyc-before.jpg" width="1600" height="800" loading="lazy" alt="YPYC website before the redesign">
+        <span class="tag">Before</span>
+        <span class="tag after">After</span>
+        <span class="ba-handle" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Slide to compare the YPYC website before and after">
       </div>
+      <p class="ba-hint">Drag the slider to compare →</p>
     </div>
   </div>
 </section>
 
 <section id="work">
   <div class="wrap">
-    <h2>Work, ref<span class="y">y</span>ned.</h2>
+    <h2>Our works</h2>
 
     <!-- Filter tabs: cards carry data-cat (space-separated), script.js does the rest -->
     <div class="filters" role="group" aria-label="Filter work by service" hidden>
@@ -156,24 +146,22 @@
       </div>
     </div>
 
-    <!-- Swap each placeholder span for a screenshot <img> and fill in the links -->
     <div class="cat">
       <h3>Websites</h3>
       <div class="sites">
         <article class="site" data-cat="build">
-          <div class="site-shot"><span>[PLACEHOLDER] YPYC screenshot</span></div>
+          <div class="site-shot"><img src="ypyc-after.jpg" width="1600" height="800" loading="lazy" alt="YPYC website home page"></div>
           <h4>YPYC</h4>
           <a href="#" target="_blank" rel="noopener">Visit site ↗</a><!-- [PLACEHOLDER] YPYC URL -->
         </article>
         <article class="site" data-cat="build">
-          <div class="site-shot"><span>[PLACEHOLDER] Grains and Pods screenshot</span></div>
+          <a class="site-shot" href="https://grainsandpods.org" target="_blank" rel="noopener" tabindex="-1"><img src="site-grainsandpods.jpg" width="1280" height="800" loading="lazy" alt="Grains and Pods website home page"></a>
           <h4>Grains and Pods</h4>
-          <a href="#" target="_blank" rel="noopener">Visit site ↗</a><!-- [PLACEHOLDER] Grains and Pods URL -->
+          <a href="https://grainsandpods.org" target="_blank" rel="noopener">Visit site ↗</a>
         </article>
         <article class="site" data-cat="build">
-          <div class="site-shot"><span>[PLACEHOLDER] Refyne site screenshot</span></div>
+          <a class="site-shot" href="https://refyne-portfolio.vercel.app" target="_blank" rel="noopener" tabindex="-1"><img src="site-refyne.jpg" width="1280" height="800" loading="lazy" alt="Refyne website home page"></a>
           <h4>Refyne</h4>
-          <p>refyne-portfolio.vercel.app — designed and coded by me</p>
           <a href="https://refyne-portfolio.vercel.app" target="_blank" rel="noopener">Visit site ↗</a>
         </article>
       </div>

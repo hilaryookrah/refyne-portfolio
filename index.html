@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hilary Osei-Okrah | Video editor for creators and small businesses | REFYNE</title>
-<meta name="description" content="REFYNE is a video editing studio run by Hilary Osei-Okrah. Send your raw footage and get a finished video back in 3–5 days, with one revision included.">
+<title>Refyne · Video Production, Editing &amp; Web Design in Accra</title>
+<meta name="description" content="Refyne shoots, edits and designs content and builds websites for creators, brands and businesses in Accra, Ghana. Book a free call with Hilary.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#0F3D4C">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta property="og:type" content="website">
-<meta property="og:title" content="REFYNE | Video editing by Hilary Osei-Okrah">
-<meta property="og:description" content="You create. I refyne. Video editing for creators and brands.">
+<meta property="og:title" content="Refyne · Video Production, Editing &amp; Web Design in Accra">
+<meta property="og:description" content="Refyne shoots, edits and designs content and builds websites for creators, brands and businesses in Accra, Ghana. Book a free call with Hilary.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Unbounded:wght@700&display=swap" rel="stylesheet">
@@ -30,7 +30,7 @@
       <ul>
         <li><a href="#work">Work</a></li>
         <li><a href="#services">Services</a></li>
-        <li><a href="#editor">Editor</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#process">Process</a></li>
         <li><a class="navcta" href="https://tally.so/r/0QZkLN" target="_blank" rel="noopener">Book a call</a></li>
       </ul>
@@ -38,9 +38,12 @@
 
     <div class="hero-grid">
     <div class="hero-copy">
+    <p class="eyebrow">VIDEO · CONTENT · WEBSITES</p>
     <h1>You create. I refyne.</h1>
-    <p class="lead">Hi, I’m Hilary, the creative behind Refyne. I transform your ideas into polished, engaging content that stands out, connects, and leaves an impression.</p>
+    <p class="lead">Refyne is a creative agency that brings your vision to life, on camera, in the edit and online.</p>
+    <p class="service-line">Shoot · Edit · Design · Build</p>
     <div class="row"><a class="btn" href="https://tally.so/r/0QZkLN" target="_blank" rel="noopener">Book a call ↗</a><a class="ghost" href="#work">See the work ↓</a></div>
+    <p class="hero-note">Based in Accra · Working with clients anywhere</p>
     </div>
     <div class="hero-phones" role="group" aria-label="Two of my videos">
       <figure class="phone reel hp1"><div class="screen" data-id="jhW9QTAsHRA" data-file="hero-short" data-title="Featured video" style="background-image:url(https://i.ytimg.com/vi/jhW9QTAsHRA/maxresdefault.jpg),url(https://i.ytimg.com/vi/jhW9QTAsHRA/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center"><button class="go" aria-label="Play featured video"><i></i></button></div></figure>
@@ -53,10 +56,10 @@
 
 <main>
 
-<section id="work">
+<section id="raw">
   <div class="wrap">
-    <h2>Crafted by Ref<span class="y">y</span>ne</h2>
-    
+    <h2>Raw in. Ref<span class="y">y</span>ned out.</h2>
+    <p class="sub">Same footage, same idea, completely different result. Here’s what changes when it goes through Refyne.</p>
 
     <div class="cat cmp">
       <div class="ba-copy">
@@ -70,14 +73,66 @@
       <p class="swipe">Swipe to compare →</p>
       </div>
     </div>
+
+    <!-- Website before/after. Swap each placeholder span for an <img>, e.g.
+         <img src="ypyc-before-1.jpg" width="1280" height="800" loading="lazy" alt="..."> -->
+    <div class="cat">
+      <h3>YPYC website</h3>
+      <div class="ba-sites" role="group" aria-label="Website before and after">
+        <figure class="ba-site">
+          <span class="tag">Before</span>
+          <div class="ba-shots">
+            <div class="site-shot"><span>[PLACEHOLDER] YPYC before image 1</span></div>
+            <div class="site-shot"><span>[PLACEHOLDER] YPYC before image 2</span></div>
+          </div>
+          <figcaption>Before: no website</figcaption>
+        </figure>
+        <figure class="ba-site after">
+          <span class="tag">After</span>
+          <div class="ba-shots">
+            <div class="site-shot"><span>[PLACEHOLDER] YPYC after image 1</span></div>
+            <div class="site-shot"><span>[PLACEHOLDER] YPYC after image 2</span></div>
+          </div>
+          <figcaption>After: live in [PLACEHOLDER] days</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Work, ref<span class="y">y</span>ned.</h2>
+
+    <!-- Filter tabs: cards carry data-cat (space-separated), script.js does the rest -->
+    <div class="filters" role="group" aria-label="Filter work by service" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="shoot" aria-pressed="false" data-note="Footage I filmed myself, made to be edited">Shoot</button>
+      <button type="button" data-filter="edit" aria-pressed="false" data-note="Short-form that hooks, long-form that holds">Edit</button>
+      <button type="button" data-filter="design" aria-pressed="false" data-note="The frame before the play button">Design</button>
+      <button type="button" data-filter="build" aria-pressed="false" data-note="Websites, landing pages and booking pages">Build</button>
+    </div>
+    <p class="filter-note" aria-live="polite"></p>
+
+    <!-- Only shows under the Shoot tab until there's real footage.
+         For clips you filmed, add "shoot" to data-cat and <span class="filmed">Filmed by Refyne</span> to the card. -->
+    <div class="cat" hidden>
+      <h3>Filmed by Refyne</h3>
+      <div class="sites">
+        <div class="site" data-cat="shoot" data-only hidden>
+          <div class="site-shot"><span>[PLACEHOLDER] Clips or stills you filmed yourself</span></div>
+        </div>
+      </div>
+    </div>
+
     <div class="cat">
       <h3>Short-form videos</h3>
       <p>Capturing the moments that stand out.</p>
       <div class="phones four" role="group" aria-label="Short-form videos">
-        <figure class="phone reel"><span class="tag">Fun vlog</span><div class="screen" data-id="p7BH8-mOSQk" style="background-image:url(https://i.ytimg.com/vi/p7BH8-mOSQk/maxresdefault.jpg),url(https://i.ytimg.com/vi/p7BH8-mOSQk/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="vlog" data-title="Good Times, Rolling"><button class="go" aria-label="Play Good Times, Rolling"><i></i></button></div><figcaption><strong>Good Times, Rolling</strong><a href="https://youtube.com/shorts/p7BH8-mOSQk" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
-        <figure class="phone reel"><span class="tag">Pop quiz</span><div class="screen" data-id="XwdOJcnwHIo" style="background-image:url(https://i.ytimg.com/vi/XwdOJcnwHIo/maxresdefault.jpg),url(https://i.ytimg.com/vi/XwdOJcnwHIo/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="qna" data-title="Quick Fire Q&amp;A"><button class="go" aria-label="Play Quick Fire Q&amp;A"><i></i></button></div><figcaption><strong>Quick Fire Q&amp;A</strong><a href="https://youtube.com/shorts/XwdOJcnwHIo" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
-        <figure class="phone reel"><span class="tag">Talking head</span><div class="screen" data-id="hyhEn8IBnus" style="background-image:url(https://i.ytimg.com/vi/hyhEn8IBnus/maxresdefault.jpg),url(https://i.ytimg.com/vi/hyhEn8IBnus/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="talking-head-1" data-title="Face to Camera"><button class="go" aria-label="Play Face to Camera"><i></i></button></div><figcaption><strong>Face to Camera</strong><a href="https://youtube.com/shorts/hyhEn8IBnus" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
-        <figure class="phone reel"><span class="tag">Talking head</span><div class="screen" data-id="1arye_pbvkE" style="background-image:url(https://i.ytimg.com/vi/1arye_pbvkE/maxresdefault.jpg),url(https://i.ytimg.com/vi/1arye_pbvkE/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="talking-head-2" data-title="Straight Talk"><button class="go" aria-label="Play Straight Talk"><i></i></button></div><figcaption><strong>Straight Talk</strong><a href="https://youtube.com/shorts/1arye_pbvkE" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
+        <figure class="phone reel" data-cat="edit"><span class="tag">Fun vlog</span><div class="screen" data-id="p7BH8-mOSQk" style="background-image:url(https://i.ytimg.com/vi/p7BH8-mOSQk/maxresdefault.jpg),url(https://i.ytimg.com/vi/p7BH8-mOSQk/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="vlog" data-title="Good Times, Rolling"><button class="go" aria-label="Play Good Times, Rolling"><i></i></button></div><figcaption><strong>Good Times, Rolling</strong><a href="https://youtube.com/shorts/p7BH8-mOSQk" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
+        <figure class="phone reel" data-cat="edit"><span class="tag">Pop quiz</span><div class="screen" data-id="XwdOJcnwHIo" style="background-image:url(https://i.ytimg.com/vi/XwdOJcnwHIo/maxresdefault.jpg),url(https://i.ytimg.com/vi/XwdOJcnwHIo/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="qna" data-title="Quick Fire Q&amp;A"><button class="go" aria-label="Play Quick Fire Q&amp;A"><i></i></button></div><figcaption><strong>Quick Fire Q&amp;A</strong><a href="https://youtube.com/shorts/XwdOJcnwHIo" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
+        <figure class="phone reel" data-cat="edit"><span class="tag">Talking head</span><div class="screen" data-id="hyhEn8IBnus" style="background-image:url(https://i.ytimg.com/vi/hyhEn8IBnus/maxresdefault.jpg),url(https://i.ytimg.com/vi/hyhEn8IBnus/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="talking-head-1" data-title="Face to Camera"><button class="go" aria-label="Play Face to Camera"><i></i></button></div><figcaption><strong>Face to Camera</strong><a href="https://youtube.com/shorts/hyhEn8IBnus" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
+        <figure class="phone reel" data-cat="edit"><span class="tag">Talking head</span><div class="screen" data-id="1arye_pbvkE" style="background-image:url(https://i.ytimg.com/vi/1arye_pbvkE/maxresdefault.jpg),url(https://i.ytimg.com/vi/1arye_pbvkE/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="talking-head-2" data-title="Straight Talk"><button class="go" aria-label="Play Straight Talk"><i></i></button></div><figcaption><strong>Straight Talk</strong><a href="https://youtube.com/shorts/1arye_pbvkE" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
       </div>
       <p class="swipe">Swipe to see more →</p>
     </div>
@@ -85,7 +140,7 @@
     <div class="cat">
       <h3>Recap video</h3>
       <p>Making every scene count.</p>
-      <div class="wide">
+      <div class="wide" data-cat="edit">
         <div class="screen wscreen" data-id="S5489oZbiqk" data-file="recap" data-title="Recap video"><button class="go" aria-label="Play recap video"><i></i></button></div>
         <a class="yt" href="https://youtu.be/S5489oZbiqk" target="_blank" rel="noopener">Watch on YouTube ↗</a>
       </div>
@@ -95,9 +150,32 @@
       <h3>Thumbnails</h3>
       <p>Made to get the click. Open one to see the detail.</p>
       <div class="grid">
-        <a class="tile thumb" href="thumb-flawless-makeup-look.jpg" target="_blank" rel="noopener" aria-label="View full thumbnail: How to get a flawless makeup look"><img src="thumb-flawless-makeup-look.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: How to get a flawless makeup look"><span>How to get a flawless makeup look</span></a>
-        <a class="tile thumb" href="thumb-get-to-know-me.jpg" target="_blank" rel="noopener" aria-label="View full thumbnail: Get to know me"><img src="thumb-get-to-know-me.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: Get to know me"><span>Get to know me</span></a>
-        <a class="tile thumb" href="thumb-punta-cana-vlog.jpg" target="_blank" rel="noopener" aria-label="View full thumbnail: Punta Cana vlog"><img src="thumb-punta-cana-vlog.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: Punta Cana vlog"><span>Punta Cana vlog</span></a>
+        <a class="tile thumb" data-cat="design" href="thumb-flawless-makeup-look.jpg" target="_blank" rel="noopener" aria-label="View full thumbnail: How to get a flawless makeup look"><img src="thumb-flawless-makeup-look.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: How to get a flawless makeup look"><span>How to get a flawless makeup look</span></a>
+        <a class="tile thumb" data-cat="design" href="thumb-get-to-know-me.jpg" target="_blank" rel="noopener" aria-label="View full thumbnail: Get to know me"><img src="thumb-get-to-know-me.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: Get to know me"><span>Get to know me</span></a>
+        <a class="tile thumb" data-cat="design" href="thumb-punta-cana-vlog.jpg" target="_blank" rel="noopener" aria-label="View full thumbnail: Punta Cana vlog"><img src="thumb-punta-cana-vlog.jpg" width="1280" height="720" loading="lazy" alt="Thumbnail: Punta Cana vlog"><span>Punta Cana vlog</span></a>
+      </div>
+    </div>
+
+    <!-- Swap each placeholder span for a screenshot <img> and fill in the links -->
+    <div class="cat">
+      <h3>Websites</h3>
+      <div class="sites">
+        <article class="site" data-cat="build">
+          <div class="site-shot"><span>[PLACEHOLDER] YPYC screenshot</span></div>
+          <h4>YPYC</h4>
+          <a href="#" target="_blank" rel="noopener">Visit site ↗</a><!-- [PLACEHOLDER] YPYC URL -->
+        </article>
+        <article class="site" data-cat="build">
+          <div class="site-shot"><span>[PLACEHOLDER] Grains and Pods screenshot</span></div>
+          <h4>Grains and Pods</h4>
+          <a href="#" target="_blank" rel="noopener">Visit site ↗</a><!-- [PLACEHOLDER] Grains and Pods URL -->
+        </article>
+        <article class="site" data-cat="build">
+          <div class="site-shot"><span>[PLACEHOLDER] Refyne site screenshot</span></div>
+          <h4>Refyne</h4>
+          <p>refyne-portfolio.vercel.app — designed and coded by me</p>
+          <a href="https://refyne-portfolio.vercel.app" target="_blank" rel="noopener">Visit site ↗</a>
+        </article>
       </div>
     </div>
   </div>
@@ -105,113 +183,136 @@
 
 <section class="services" id="services">
   <div class="wrap">
-    <h2>Services</h2>
+    <h2>What I can do for you</h2>
+    <p class="sub">From the first frame to the final click.</p>
     <details class="svc" open>
-      <summary><span class="num">01</span><h3>Short-Form Video Editing</h3><span class="plus" aria-hidden="true"></span></summary>
-      <ul>
-        <li>Instagram Reels</li>
-        <li>TikTok videos</li>
-        <li>YouTube Shorts</li>
-        <li>Engaging hooks and pacing</li>
-        <li>Subtitles and animated captions</li>
-        <li>Music selection and audio syncing</li>
-        <li>Creative transitions and visual effects</li>
-        <li>Colour correction and grading</li>
-      </ul>
+      <summary><span class="num">01</span><h3>Shoot <span class="tagline">Lights. Camera. You.</span></h3><span class="plus" aria-hidden="true"></span></summary>
+      <div class="svc-body">
+        <p>No footage yet? I’ll come and get it, filmed with the edit already in mind.</p>
+        <ul>
+          <li>Event coverage: launches, parties, programmes, church and school events</li>
+          <li>Business content: your space, your products, your team at work</li>
+          <li>Behind-the-scenes and day-in-the-life footage</li>
+          <li>Personal brand and introduction videos</li>
+        </ul>
+      </div>
     </details>
     <details class="svc">
-      <summary><span class="num">02</span><h3>Long-Form Video Editing</h3><span class="plus" aria-hidden="true"></span></summary>
-      <ul>
-        <li>YouTube videos</li>
-        <li>Interviews and talking-head videos</li>
-        <li>Podcasts and video conversations</li>
-        <li>Storytelling, pacing, and seamless cuts</li>
-        <li>Audio cleanup and sound design</li>
-        <li>Captions, motion graphics, and visual effects</li>
-        <li>Colour correction and grading</li>
-      </ul>
+      <summary><span class="num">02</span><h3>Edit <span class="tagline">Where the magic is.</span></h3><span class="plus" aria-hidden="true"></span></summary>
+      <div class="svc-body">
+        <p>Short-form that hooks in a second. Long-form that keeps people watching.</p>
+        <ul>
+          <li>Reels, TikToks and YouTube Shorts</li>
+          <li>YouTube videos and vlogs</li>
+          <li>Event recaps and highlight videos</li>
+          <li>Subtitles, colour, sound and motion graphics</li>
+        </ul>
+      </div>
     </details>
     <details class="svc">
-      <summary><span class="num">03</span><h3>YouTube Thumbnails &amp; Covers</h3><span class="plus" aria-hidden="true"></span></summary>
-      <ul>
-        <li>YouTube thumbnails</li>
-        <li>Video covers</li>
-        <li>Compelling text and visual elements</li>
-      </ul>
+      <summary><span class="num">03</span><h3>Design <span class="tagline">The frame before the play button.</span></h3><span class="plus" aria-hidden="true"></span></summary>
+      <div class="svc-body">
+        <p>Visuals that make people stop and click.</p>
+        <ul>
+          <li>YouTube thumbnails</li>
+          <li>Reel and TikTok covers</li>
+          <li>Social media graphics</li>
+        </ul>
+      </div>
     </details>
+    <details class="svc">
+      <summary><span class="num">04</span><h3>Build <span class="tagline">Somewhere to send them.</span></h3><span class="plus" aria-hidden="true"></span></summary>
+      <div class="svc-body">
+        <p>A website that looks as good as your content and turns visitors into clients.</p>
+        <ul>
+          <li>Landing pages for launches, offers and events</li>
+          <li>Booking and enquiry pages</li>
+          <li>Portfolio websites for creatives and professionals</li>
+          <li>Business websites</li>
+        </ul>
+      </div>
+    </details>
+    <p class="express"><span><strong>Need it fast?</strong> Express delivery is available on editing for an extra fee.</span> <span><strong>Want more than one?</strong> Shoot + edit, or video + website, come as a package. Ask on your call.</span></p>
   </div>
 </section>
 
 <section class="value" id="value">
   <div class="wrap">
-    <h2>What changes when you hand off your editing</h2>
+    <h2>Why work with Refyne</h2>
     <ul class="gets">
-      <li><h3>Editing stops eating your week</h3><p>You film, I edit. You get your time back.</p></li>
-      <li><h3>Videos people stay for</h3><p>I cut the slow parts and keep the moments that land.</p></li>
-      <li><h3>Footage that gets posted</h3><p>Your camera roll becomes finished videos you can upload.</p></li>
-      <li><h3>Made to hold attention</h3><p>Strong hooks, better pacing, and visuals that keep viewers watching.</p></li>
+      <li><h3>Everything in one place</h3><p>Filming, editing, design and your website, handled from start to finish by one studio.</p></li>
+      <li><h3>You get your time back</h3><p>Send the clips, or just the idea. I handle the rest while you run your business.</p></li>
+      <li><h3>Content that gets watched</h3><p>Hooks in the first second, captions for people on mute, cuts that hold attention.</p></li>
+      <li><h3>Attention that turns into bookings</h3><p>A website built to turn viewers into enquiries and paying clients.</p></li>
     </ul>
-    <p class="fit">For creators and businesses with footage but no time to edit.</p>
     <a class="btn" href="https://tally.so/r/0QZkLN" target="_blank" rel="noopener">Book a call ↗</a>
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="mq"><span>Short-Form Video Editing</span><i></i><span>Long-Form Video Editing</span><i></i><span>YouTube Thumbnails &amp; Covers</span><i></i><span>Creative post-production</span><i></i><span>Short-Form Video Editing</span><i></i><span>Long-Form Video Editing</span><i></i><span>YouTube Thumbnails &amp; Covers</span><i></i><span>Creative post-production</span><i></i></div></div>
+<div class="marquee" aria-hidden="true"><div class="mq"><span>Shoot</span><i></i><span>Edit</span><i></i><span>Design</span><i></i><span>Build</span><i></i><span>Shoot</span><i></i><span>Edit</span><i></i><span>Design</span><i></i><span>Build</span><i></i><span>Shoot</span><i></i><span>Edit</span><i></i><span>Design</span><i></i><span>Build</span><i></i><span>Shoot</span><i></i><span>Edit</span><i></i><span>Design</span><i></i><span>Build</span><i></i><span>Shoot</span><i></i><span>Edit</span><i></i><span>Design</span><i></i><span>Build</span><i></i><span>Shoot</span><i></i><span>Edit</span><i></i><span>Design</span><i></i><span>Build</span><i></i></div></div>
 
-<section class="about" id="editor">
+<section class="about" id="about">
   <div class="wrap">
     <div>
-      <p class="eyebrow">Meet the editor</p>
+      <p class="eyebrow">Meet the founder</p>
       <h2>Hilary Osei-Okrah</h2>
-      <p class="kicker">The editor behind every cut.</p>
-      <p>I see potential in the footage most people leave unfinished.</p>
-      <p>For me, editing is storytelling, rhythm and knowing when to let a moment speak for itself.</p>
-      <p>I started Refyne to help creators and brands turn what they already have into content that connects.</p>
+      <p class="role">Founder &amp; Creative Director</p>
+      <p class="kicker">The one behind the camera, the timeline and the code.</p>
+      <p>I’ve been the family videographer for as long as I can remember: birthdays, outings, little moments nobody else thought to keep. Then my sister, my friends and my colleagues started asking. “Hilary, can you film this?” “Can you edit this?” “Can you build me a website?”</p>
+      <p>They all had the vision. They just didn’t have the time. So I built Refyne to take that off their plate, from the first shot to the live website.</p>
+      <p>I studied computer science, so the websites are built properly, not just pretty. And I still edit like I did at those family parties: until every cut lands on the beat.</p>
       <ul class="stats">
-      <li><strong>3+</strong><span>years of experience</span></li>
-      <li><strong>50+</strong><span>projects</span></li>
+      <li><strong>3+</strong><span>years creating</span></li>
+      <li><strong>100+</strong><span>projects delivered</span></li>
     </ul>
-      <ul class="tools" aria-label="Tools I use"><li class="label">Tools</li><li>Canva</li><li>CapCut</li><li>Figma</li></ul>
+      <div class="toolset" role="group" aria-label="Tools I use">
+        <ul class="tools"><li class="label">Shoot</li><li>iPhone</li><li>Lighting</li><li>Audio</li></ul>
+        <ul class="tools"><li class="label">Edit</li><li>CapCut</li><li>Edits</li></ul>
+        <ul class="tools"><li class="label">Design</li><li>Canva</li><li>Figma</li></ul>
+        <ul class="tools"><li class="label">Build</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li></ul>
+      </div>
       <p class="statement"><span>Less noise.</span> <span>More story.</span> <span>Better content.</span></p>
     </div>
-    <figure class="portrait"><img src="hilary-portrait.jpg" width="640" height="733" alt="Hilary smiling on a green velvet sofa, one hand in her hair"><figcaption><b>Hilary Osei-Okrah</b><span>Founder &amp; Creative Editor</span></figcaption></figure>
+    <figure class="portrait"><img src="hilary-portrait.jpg" width="640" height="733" alt="Hilary smiling on a green velvet sofa, one hand in her hair"><figcaption><b>Hilary Osei-Okrah</b><span>Founder &amp; Creative Director</span></figcaption></figure>
   </div>
 </section>
 
 <section class="process" id="process">
   <div class="wrap">
-    <h2>From your camera roll to your next post.</h2>
+    <h2>How it works</h2>
+    <p class="sub">Every project gets the full production, whether it starts with footage or just an idea.</p>
     <ol class="steps">
-      <li><b>01</b><h3>You send</h3><p>Your footage, brief, references, or rough idea.</p></li>
-      <li><b>02</b><h3>We align</h3><p>A quick call about your vision.</p></li>
-      <li><b>03</b><h3>I create</h3><p>Your first draft, shaped around your idea.</p></li>
-      <li><b>04</b><h3>We refine</h3><p>Feedback in, polish on.</p></li>
-      <li><b>05</b><h3>You post</h3><p>Ready to post.</p></li>
+      <li><b>01</b><h3>You share the idea.</h3><p>Send your footage, your brief, or just what’s in your head.</p></li>
+      <li><b>02</b><h3>We align.</h3><p>A free 10–20 minute call to agree what we’re making, for where, and by when.</p></li>
+      <li><b>03</b><h3>I create.</h3><p>I film, edit, design or build, and keep you updated along the way.</p></li>
+      <li><b>04</b><h3>We refine.</h3><p>You give notes and I polish. Two free rounds of revisions included.</p></li>
+      <li><b>05</b><h3>You launch.</h3><p>You post, publish or go live. People stop scrolling.</p></li>
     </ol>
   </div>
 </section>
 
 <section class="proof" aria-label="Clients">
   <div class="wrap">
-    <ul class="logos" aria-label="Brands I have worked with">
+    <ul class="logos" aria-label="Brands I’ve worked with">
       <li><img src="logo-shinells.png" alt="Shinells Beauty Palace logo" height="240"></li>
       <li><img src="logo-tci.png" alt="The Career Initiative logo" height="240"></li>
       <li><img src="logo-ypc.png" alt="YPC logo" height="240"></li><li><img src="logo-4thefuture.png" alt="4thefuture logo" height="240"></li>
+      <li><img src="logo-gpl.jpg" alt="Grains and Pods Ltd logo" width="360" height="360"></li>
     </ul>
-    <p class="proof-label">Brands I have worked with</p>
+    <p class="proof-label">Brands I’ve worked with</p>
   </div>
 </section>
 
 <section class="contact" id="contact">
   <div class="wrap duo">
     <div class="copy">
-    <h2>Let’s work together</h2>
-    <p>Book a call or send me an email.</p>
+    <h2>Got a vision? Let’s bring it to life.</h2>
+    <p>Whether you need it filmed, edited, designed or built, or you’re still working out what you need, start with a free call. No full idea required.</p>
     <div class="cta-row">
-      <a class="btn" href="https://tally.so/r/0QZkLN" target="_blank" rel="noopener">Book a call ↗</a>
-      <a class="btn alt" href="mailto:hilaryoseiokrah@gmail.com?subject=Project%20enquiry">Send an email</a>
+      <a class="btn" href="https://tally.so/r/0QZkLN" target="_blank" rel="noopener">Book a free call ↗</a>
+      <a class="btn alt" href="mailto:hilaryrefynes@gmail.com?subject=Project%20enquiry">Email me</a>
     </div>
-    <a class="mail" href="mailto:hilaryoseiokrah@gmail.com">hilaryoseiokrah@gmail.com</a>
+    <a class="mail" href="mailto:hilaryrefynes@gmail.com">hilaryrefynes@gmail.com</a>
     </div>
   </div>
 </section>
@@ -219,8 +320,13 @@
 
 <footer>
   <div class="wrap sign">
-    <div><strong>REFYNE®</strong>Your vision, refined.</div>
-    <div><strong>Hilary Osei-Okrah</strong>Founder &amp; Creative Editor<br>Video Editing · YouTube Thumbnails &amp; Covers · Creative Post-Production</div>
+    <div><strong>ref<b>y</b>ne</strong>Your vision, refined.</div>
+    <p class="foot-services">Shoot · Edit · Design · Build</p>
+    <ul class="social">
+      <li><a href="https://www.instagram.com/refynestudio.gh/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>Instagram</a></li>
+      <li><a href="https://www.tiktok.com/@refynestudio.gh" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a></li>
+    </ul>
+    <p class="legal">© 2026 Refyne · Hilary Osei-Okrah, Founder &amp; Creative Director · Accra, Ghana</p>
   </div>
 </footer>
 <script src="script.js"></script>

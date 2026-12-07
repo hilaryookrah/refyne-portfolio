@@ -26,11 +26,63 @@
   document.addEventListener('click',function(e){var t=e.target.closest('.thumb');if(t){if(e.metaKey||e.ctrlKey||e.shiftKey||e.button){return}e.preventDefault();openLb(t);return}if(!box.hidden&&!e.target.closest('img'))closeLb()});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!box.hidden)closeLb()});
   document.querySelectorAll('.svc').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.querySelectorAll('.svc[open]').forEach(function(x){if(x!==d)x.removeAttribute('open')})})});
+
+  // work filter tabs. Cards marked data-only stay out of "All"
+  var tabs=document.querySelector('.filters');
+  if(tabs){
+    var note=document.querySelector('.filter-note');
+    var items=document.querySelectorAll('#work [data-cat]'), groups=document.querySelectorAll('#work .cat');
+    function filter(f){
+      document.querySelectorAll('#work .screen.live').forEach(reset); // stop anything playing
+      tabs.querySelectorAll('button').forEach(function(b){
+        var on=b.dataset.filter===f;
+        b.setAttribute('aria-pressed',on);
+        if(on)note.textContent=b.dataset.note||'';
+      });
+      items.forEach(function(el){
+        el.hidden=f==='all'?el.hasAttribute('data-only'):el.dataset.cat.split(' ').indexOf(f)<0;
+      });
+      groups.forEach(function(g){g.hidden=!g.querySelector('[data-cat]:not([hidden])')});
+    }
+    tabs.hidden=false;
+    tabs.addEventListener('click',function(e){var b=e.target.closest('button');if(b)filter(b.dataset.filter)});
+    filter('all');
+  }
   if(rm)return;
   var h=document.querySelector('.hero h1');
   h.innerHTML=h.textContent.split(' ').map(function(w,i){return '<span class="w"><span style="--i:'+i+'">'+w+'</span></span>'}).join(' ');
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(function(){t.classList.remove('rv','in')},1100)}})},{threshold:.15});
-  document.querySelectorAll('.tile,.steps li,.cat>p,.statement,.express,.portrait img,.clips img').forEach(function(el,i){el.classList.add('rv');el.style.setProperty('--d',(i%3)*90+'ms');io.observe(el)});
+  // everything below the hero fades up as it scrolls into view
+  var revealList=[
+    'main h2','main .sub','.about .eyebrow','.role','.kicker','.about .wrap>div>p:not(.statement)',
+    '.cat>h3','.cat>p','.ba-caption','.cmp .phones','.ba-site','.filters','.phones.four .phone','.wide',
+    '.tile','.site','.svc','.express','.gets li','.value .btn','.stats li','.toolset .tools','.statement',
+    '.portrait img','.steps li','.logos li','.proof-label','.contact .copy>*','footer .sign>*'
+  ].join(',');
+  document.querySelectorAll(revealList).forEach(function(el,i){el.classList.add('rv');el.style.setProperty('--d',(i%3)*90+'ms');io.observe(el)});
+
+  // count the stats up from zero the first time they're seen, e.g. 0 → 100+
+  var counter=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;
+    var el=e.target, end=+el.dataset.end, suffix=el.dataset.suffix, start=null, dur=1600;
+    counter.unobserve(el);
+    function tick(t){
+      if(start===null)start=t;
+      var p=Math.min((t-start)/dur,1), eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(end*eased)+suffix;
+      if(p<1)requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  })},{threshold:.6});
+  document.querySelectorAll('.stats strong').forEach(function(el){
+    var m=el.textContent.match(/^(\d+)(.*)$/);
+    if(!m)return;
+    el.dataset.end=m[1];el.dataset.suffix=m[2];
+    el.style.minWidth=el.offsetWidth+'px'; // stop the layout jumping as digits change
+    el.setAttribute('aria-label',el.textContent); // screen readers get the final number
+    el.textContent='0'+m[2];
+    counter.observe(el);
+  });
   if(!fine)return;
   addEventListener('pointermove',function(e){
     var x=e.clientX,y=e.clientY,t=e.target;

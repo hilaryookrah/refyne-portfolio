@@ -1,13 +1,13 @@
-# REFYNE portfolio
+# Refyne portfolio
 
 Static site: plain HTML, CSS and JavaScript. No build step.
 
 ## Files
 - `index.html` page content
 - `styles.css` all styling
-- `script.js` animations, custom cursor, video players
-- `images/` your photos and thumbnails (swap a file to change a picture, keep the same name)
-- `videos/` optional: add `raw.mp4` and `refined.mp4` here and the phone players use them instead of YouTube
+- `script.js` animations, video players, thumbnail viewer and work filter tabs
+- Images (`.jpg`, `.png`, `.svg`) sit next to `index.html`. To change a picture, replace the file and keep the same name.
+- Optional videos: add an `.mp4` next to `index.html` named after a player's `data-file` (for example `raw.mp4` or `refined.mp4`) and that player uses it instead of YouTube.
 - `vercel.json`, `package.json` hosting config (no need to edit)
 
 ## Deploy

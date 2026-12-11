@@ -27,7 +27,7 @@
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!box.hidden)closeLb()});
   document.querySelectorAll('.svc').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.querySelectorAll('.svc[open]').forEach(function(x){if(x!==d)x.removeAttribute('open')})})});
 
-  // work filter tabs. Cards marked data-only stay out of "All"
+  // work filter tabs. Cards carry data-cat; data-only cards stay out of "All"
   var tabs=document.querySelector('.filters');
   if(tabs){
     var note=document.querySelector('.filter-note');
@@ -49,34 +49,6 @@
     filter('all');
   }
 
-  // before/after slider: drag anywhere on it, or use arrow keys via the hidden range input
-  document.querySelectorAll('.ba-slider').forEach(function(s){
-    var input=s.querySelector('input'), dragging=false, touched=false;
-    function set(p){p=Math.max(0,Math.min(100,p));s.style.setProperty('--pos',p+'%');input.value=p}
-    function fromX(x){var r=s.getBoundingClientRect();set((x-r.left)/r.width*100)}
-    s.addEventListener('pointerdown',function(e){
-      dragging=touched=true;s.classList.add('dragging');s.setPointerCapture(e.pointerId);
-      if(e.pointerType==='mouse')fromX(e.clientX); // on touch, wait for a drag so a scroll doesn't jump it
-    });
-    s.addEventListener('pointermove',function(e){if(dragging)fromX(e.clientX)});
-    ['pointerup','pointercancel'].forEach(function(t){s.addEventListener(t,function(){dragging=false;s.classList.remove('dragging')})});
-    input.addEventListener('input',function(){touched=true;set(+input.value)});
-    if(rm)return;
-    // a quick nudge the first time it's seen, so people know it moves
-    var seen=new IntersectionObserver(function(es){
-      if(!es[0].isIntersecting)return;
-      seen.disconnect();
-      var keys=[50,32,68,50], dur=1800, t0=null;
-      setTimeout(function(){requestAnimationFrame(function step(t){
-        if(touched)return;
-        if(t0===null)t0=t;
-        var p=Math.min((t-t0)/dur,1), seg=Math.min(Math.floor(p*3),2), local=p*3-seg, e=local<.5?2*local*local:1-Math.pow(-2*local+2,2)/2;
-        set(keys[seg]+(keys[seg+1]-keys[seg])*e);
-        if(p<1)requestAnimationFrame(step);
-      })},400);
-    },{threshold:.6});
-    seen.observe(s);
-  });
   if(rm)return;
   var h=document.querySelector('.hero h1');
   h.innerHTML=h.textContent.split(' ').map(function(w,i){return '<span class="w"><span style="--i:'+i+'">'+w+'</span></span>'}).join(' ');
@@ -84,8 +56,8 @@
   // everything below the hero fades up as it scrolls into view
   var revealList=[
     'main h2','main .sub','.about .eyebrow','.role','.kicker','.about .wrap>div>p:not(.statement)',
-    '.cat>h3','.cat>p','.ba-caption','.cmp .phones','.ba-slider','.ba-hint','.filters','.phones.four .phone','.wide',
-    '.tile','.site','.svc','.express','.gets li','.value .btn','.stats li','.toolset .tools','.statement',
+    '.cat>h3','.cat>p','.ba-caption','.cmp .phones','.ba-shot','.filters','.phones.five .phone','.wide',
+    '.tile','.site','.svc','.express','.gets li','.value .btn','.stats li','.statement',
     '.portrait img','.steps li','.logos li','.proof-label','.contact .copy>*','footer .sign>*'
   ].join(',');
   document.querySelectorAll(revealList).forEach(function(el,i){el.classList.add('rv');el.style.setProperty('--d',(i%3)*90+'ms');io.observe(el)});

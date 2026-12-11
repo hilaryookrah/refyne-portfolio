@@ -15,6 +15,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Unbounded:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
@@ -23,7 +27,7 @@
   <div class="fade" aria-hidden="true"></div>
   <div class="wrap">
     <nav aria-label="Main">
-      <a class="lockup" href="#top" id="top" aria-label="REFYNE home">
+      <a class="lockup" href="#top" id="top" aria-label="Refyne home">
         <svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><rect width="120" height="120" rx="30" fill="#EAF2F1"/><path d="M62 70L82 90" stroke="#2E9E8F" stroke-width="9" stroke-linecap="round"/><path d="M44 34V86" stroke="#0F3D4C" stroke-width="9" stroke-linecap="round"/><path d="M44 34H62a17 17 0 0 1 0 34H44" stroke="#0F3D4C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 44L53 58L65 51Z" fill="#2E9E8F" stroke="#2E9E8F" stroke-width="2" stroke-linejoin="round"/></svg>
         <span>ref<b>y</b>ne</span>
       </a>
@@ -43,11 +47,10 @@
     <p class="lead">Refyne is a creative agency that brings your vision to life, on camera, in the edit and online.</p>
     <p class="service-line">Shoot · Edit · Design · Build</p>
     <div class="row"><a class="btn" href="https://tally.so/r/0QZkLN" target="_blank" rel="noopener">Book a call ↗</a><a class="ghost" href="#work">See the work ↓</a></div>
-    <p class="hero-note">Based in Accra · Working with clients anywhere</p>
+    <p class="hero-note">Based in Accra · Working with clients worldwide</p>
     </div>
-    <div class="hero-phones" role="group" aria-label="Two of my videos">
+    <div class="hero-phones">
       <figure class="phone reel hp1"><div class="screen" data-id="jhW9QTAsHRA" data-file="hero-short" data-title="Featured video" style="background-image:url(https://i.ytimg.com/vi/jhW9QTAsHRA/maxresdefault.jpg),url(https://i.ytimg.com/vi/jhW9QTAsHRA/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center"><button class="go" aria-label="Play featured video"><i></i></button></div></figure>
-      <figure class="phone reel hp2"><div class="screen" data-id="Eb46nvssv2k" data-file="qna" data-title="Quick Fire Q&amp;A" style="background-image:url(https://i.ytimg.com/vi/Eb46nvssv2k/maxresdefault.jpg),url(https://i.ytimg.com/vi/Eb46nvssv2k/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center"><button class="go" aria-label="Play Quick Fire Q&amp;A"><i></i></button></div></figure>
     </div>
     </div>
   </div>
@@ -74,55 +77,38 @@
       </div>
     </div>
 
-    <!-- Website before/after slider. Both images are 1600×800 so they line up. -->
+    <!-- Website before/after: side by side on desktop, stacked on phones -->
     <div class="cat">
       <h3>YPYC website</h3>
-      <div class="ba-slider" style="--pos:50%">
-        <img src="ypyc-after.jpg" width="1600" height="800" loading="lazy" alt="YPYC website after the Refyne redesign">
-        <img class="ba-before" src="ypyc-before.jpg" width="1600" height="800" loading="lazy" alt="YPYC website before the redesign">
-        <span class="tag">Before</span>
-        <span class="tag after">After</span>
-        <span class="ba-handle" aria-hidden="true"></span>
-        <input type="range" min="0" max="100" value="50" aria-label="Slide to compare the YPYC website before and after">
+      <div class="ba-pair">
+        <figure class="ba-shot"><img src="ypyc-before.jpg" width="1600" height="800" loading="lazy" alt="YPYC website before the redesign"><span class="tag">Before</span></figure>
+        <figure class="ba-shot"><img src="ypyc-after.jpg" width="1600" height="800" loading="lazy" alt="YPYC website after the Refyne redesign"><span class="tag after">After</span></figure>
       </div>
-      <p class="ba-hint">Drag the slider to compare →</p>
     </div>
   </div>
 </section>
 
 <section id="work">
   <div class="wrap">
-    <h2>Our works</h2>
+    <h2>Our work</h2>
 
     <!-- Filter tabs: cards carry data-cat (space-separated), script.js does the rest -->
     <div class="filters" role="group" aria-label="Filter work by service" hidden>
       <button type="button" data-filter="all" aria-pressed="true">All</button>
-      <button type="button" data-filter="shoot" aria-pressed="false" data-note="Footage I filmed myself, made to be edited">Shoot</button>
-      <button type="button" data-filter="edit" aria-pressed="false" data-note="Short-form that hooks, long-form that holds">Edit</button>
+      <button type="button" data-filter="videos" aria-pressed="false" data-note="Filmed and edited by Refyne.">Videos</button>
       <button type="button" data-filter="design" aria-pressed="false" data-note="The frame before the play button">Design</button>
       <button type="button" data-filter="build" aria-pressed="false" data-note="Websites, landing pages and booking pages">Build</button>
     </div>
     <p class="filter-note" aria-live="polite"></p>
 
-    <!-- Only shows under the Shoot tab until there's real footage.
-         For clips you filmed, add "shoot" to data-cat and <span class="filmed">Filmed by Refyne</span> to the card. -->
-    <div class="cat" hidden>
-      <h3>Filmed by Refyne</h3>
-      <div class="sites">
-        <div class="site" data-cat="shoot" data-only hidden>
-          <div class="site-shot"><span>[PLACEHOLDER] Clips or stills you filmed yourself</span></div>
-        </div>
-      </div>
-    </div>
-
     <div class="cat">
       <h3>Short-form videos</h3>
       <p>Capturing the moments that stand out.</p>
-      <div class="phones four" role="group" aria-label="Short-form videos">
-        <figure class="phone reel" data-cat="edit"><span class="tag">Fun vlog</span><div class="screen" data-id="p7BH8-mOSQk" style="background-image:url(https://i.ytimg.com/vi/p7BH8-mOSQk/maxresdefault.jpg),url(https://i.ytimg.com/vi/p7BH8-mOSQk/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="vlog" data-title="Good Times, Rolling"><button class="go" aria-label="Play Good Times, Rolling"><i></i></button></div><figcaption><strong>Good Times, Rolling</strong><a href="https://youtube.com/shorts/p7BH8-mOSQk" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
-        <figure class="phone reel" data-cat="edit"><span class="tag">Pop quiz</span><div class="screen" data-id="XwdOJcnwHIo" style="background-image:url(https://i.ytimg.com/vi/XwdOJcnwHIo/maxresdefault.jpg),url(https://i.ytimg.com/vi/XwdOJcnwHIo/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="qna" data-title="Quick Fire Q&amp;A"><button class="go" aria-label="Play Quick Fire Q&amp;A"><i></i></button></div><figcaption><strong>Quick Fire Q&amp;A</strong><a href="https://youtube.com/shorts/XwdOJcnwHIo" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
-        <figure class="phone reel" data-cat="edit"><span class="tag">Talking head</span><div class="screen" data-id="hyhEn8IBnus" style="background-image:url(https://i.ytimg.com/vi/hyhEn8IBnus/maxresdefault.jpg),url(https://i.ytimg.com/vi/hyhEn8IBnus/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="talking-head-1" data-title="Face to Camera"><button class="go" aria-label="Play Face to Camera"><i></i></button></div><figcaption><strong>Face to Camera</strong><a href="https://youtube.com/shorts/hyhEn8IBnus" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
-        <figure class="phone reel" data-cat="edit"><span class="tag">Talking head</span><div class="screen" data-id="1arye_pbvkE" style="background-image:url(https://i.ytimg.com/vi/1arye_pbvkE/maxresdefault.jpg),url(https://i.ytimg.com/vi/1arye_pbvkE/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="talking-head-2" data-title="Straight Talk"><button class="go" aria-label="Play Straight Talk"><i></i></button></div><figcaption><strong>Straight Talk</strong><a href="https://youtube.com/shorts/1arye_pbvkE" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
+      <div class="phones five" role="group" aria-label="Short-form videos">
+        <figure class="phone reel" data-cat="videos"><span class="tag">Fun vlog</span><div class="screen" data-id="p7BH8-mOSQk" style="background-image:url(https://i.ytimg.com/vi/p7BH8-mOSQk/maxresdefault.jpg),url(https://i.ytimg.com/vi/p7BH8-mOSQk/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="vlog" data-title="Fun vlog video"><button class="go" aria-label="Play fun vlog video"><i></i></button></div><figcaption><a href="https://youtube.com/shorts/p7BH8-mOSQk" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
+        <figure class="phone reel" data-cat="videos"><span class="tag">Pop quiz</span><div class="screen" data-id="XwdOJcnwHIo" style="background-image:url(https://i.ytimg.com/vi/XwdOJcnwHIo/maxresdefault.jpg),url(https://i.ytimg.com/vi/XwdOJcnwHIo/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="qna" data-title="Pop quiz video"><button class="go" aria-label="Play pop quiz video"><i></i></button></div><figcaption><a href="https://youtube.com/shorts/XwdOJcnwHIo" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
+        <figure class="phone reel" data-cat="videos"><span class="tag">Talking head</span><div class="screen" data-id="hyhEn8IBnus" style="background-image:url(https://i.ytimg.com/vi/hyhEn8IBnus/maxresdefault.jpg),url(https://i.ytimg.com/vi/hyhEn8IBnus/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="talking-head-1" data-title="Talking head video"><button class="go" aria-label="Play talking head video"><i></i></button></div><figcaption><a href="https://youtube.com/shorts/hyhEn8IBnus" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
+        <figure class="phone reel" data-cat="videos"><span class="tag">Talking head</span><div class="screen" data-id="1arye_pbvkE" style="background-image:url(https://i.ytimg.com/vi/1arye_pbvkE/maxresdefault.jpg),url(https://i.ytimg.com/vi/1arye_pbvkE/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="talking-head-2" data-title="Talking head video"><button class="go" aria-label="Play talking head video"><i></i></button></div><figcaption><a href="https://youtube.com/shorts/1arye_pbvkE" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>        <figure class="phone reel" data-cat="videos"><span class="tag">Fun recap</span><div class="screen" data-id="Eb46nvssv2k" style="background-image:url(https://i.ytimg.com/vi/Eb46nvssv2k/maxresdefault.jpg),url(https://i.ytimg.com/vi/Eb46nvssv2k/hqdefault.jpg),linear-gradient(160deg,#2E9E8F,#0F3D4C);background-size:cover;background-position:center" data-file="qna-2" data-title="Fun recap video"><button class="go" aria-label="Play fun recap video"><i></i></button></div><figcaption><a href="https://youtube.com/shorts/Eb46nvssv2k" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>
       </div>
       <p class="swipe">Swipe to see more →</p>
     </div>
@@ -130,7 +116,7 @@
     <div class="cat">
       <h3>Recap video</h3>
       <p>Making every scene count.</p>
-      <div class="wide" data-cat="edit">
+      <div class="wide" data-cat="videos">
         <div class="screen wscreen" data-id="S5489oZbiqk" data-file="recap" data-title="Recap video"><button class="go" aria-label="Play recap video"><i></i></button></div>
         <a class="yt" href="https://youtu.be/S5489oZbiqk" target="_blank" rel="noopener">Watch on YouTube ↗</a>
       </div>
@@ -160,9 +146,9 @@
           <a href="https://grainsandpods.org" target="_blank" rel="noopener">Visit site ↗</a>
         </article>
         <article class="site" data-cat="build">
-          <a class="site-shot" href="https://refyne-portfolio.vercel.app" target="_blank" rel="noopener" tabindex="-1"><img src="site-refyne.jpg" width="1280" height="800" loading="lazy" alt="Refyne website home page"></a>
+          <a class="site-shot" href="https://therefynestudio.com" target="_blank" rel="noopener" tabindex="-1"><img src="site-refyne.jpg" width="1280" height="800" loading="lazy" alt="Refyne website home page"></a>
           <h4>Refyne</h4>
-          <a href="https://refyne-portfolio.vercel.app" target="_blank" rel="noopener">Visit site ↗</a>
+          <a href="https://therefynestudio.com" target="_blank" rel="noopener">Visit site ↗</a>
         </article>
       </div>
     </div>
@@ -174,7 +160,7 @@
     <h2>What I can do for you</h2>
     <p class="sub">From the first frame to the final click.</p>
     <details class="svc" open>
-      <summary><span class="num">01</span><h3>Shoot <span class="tagline">Lights. Camera. You.</span></h3><span class="plus" aria-hidden="true"></span></summary>
+      <summary><span class="num">01</span><h3>Mobile Videography <span class="tagline">Lights. Camera. You.</span></h3><span class="plus" aria-hidden="true"></span></summary>
       <div class="svc-body">
         <p>No footage yet? I’ll come and get it, filmed with the edit already in mind.</p>
         <ul>
@@ -248,17 +234,11 @@
       <p class="kicker">The one behind the camera, the timeline and the code.</p>
       <p>I’ve been the family videographer for as long as I can remember: birthdays, outings, little moments nobody else thought to keep. Then my sister, my friends and my colleagues started asking. “Hilary, can you film this?” “Can you edit this?” “Can you build me a website?”</p>
       <p>They all had the vision. They just didn’t have the time. So I built Refyne to take that off their plate, from the first shot to the live website.</p>
-      <p>I studied computer science, so the websites are built properly, not just pretty. And I still edit like I did at those family parties: until every cut lands on the beat.</p>
+      <p>I took my computer science degree off the shelf and put it to work, so every site is built to last, not just to impress. My edits get the same treatment: every frame, sound and cut is there for a reason.</p>
       <ul class="stats">
       <li><strong>3+</strong><span>years creating</span></li>
       <li><strong>100+</strong><span>projects delivered</span></li>
     </ul>
-      <div class="toolset" role="group" aria-label="Tools I use">
-        <ul class="tools"><li class="label">Shoot</li><li>iPhone</li><li>Lighting</li><li>Audio</li></ul>
-        <ul class="tools"><li class="label">Edit</li><li>CapCut</li><li>Edits</li></ul>
-        <ul class="tools"><li class="label">Design</li><li>Canva</li><li>Figma</li></ul>
-        <ul class="tools"><li class="label">Build</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li></ul>
-      </div>
       <p class="statement"><span>Less noise.</span> <span>More story.</span> <span>Better content.</span></p>
     </div>
     <figure class="portrait"><img src="hilary-portrait.jpg" width="640" height="733" alt="Hilary smiling on a green velvet sofa, one hand in her hair"><figcaption><b>Hilary Osei-Okrah</b><span>Founder &amp; Creative Director</span></figcaption></figure>
@@ -284,7 +264,7 @@
     <ul class="logos" aria-label="Brands I’ve worked with">
       <li><img src="logo-shinells.png" alt="Shinells Beauty Palace logo" height="240"></li>
       <li><img src="logo-tci.png" alt="The Career Initiative logo" height="240"></li>
-      <li><img src="logo-ypc.png" alt="YPC logo" height="240"></li><li><img src="logo-4thefuture.png" alt="4thefuture logo" height="240"></li>
+      <li><img src="logo-ypc.png" alt="YPYC logo" height="240"></li><li><img src="logo-4thefuture.png" alt="4thefuture logo" height="240"></li>
       <li><img src="logo-gpl.jpg" alt="Grains and Pods Ltd logo" width="360" height="360"></li>
     </ul>
     <p class="proof-label">Brands I’ve worked with</p>
@@ -311,8 +291,9 @@
     <div><strong>ref<b>y</b>ne</strong>Your vision, refined.</div>
     <p class="foot-services">Shoot · Edit · Design · Build</p>
     <ul class="social">
-      <li><a href="https://www.instagram.com/refynestudio.gh/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>Instagram</a></li>
-      <li><a href="https://www.tiktok.com/@refynestudio.gh" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a></li>
+      <li><a class="icon" href="https://www.instagram.com/refynestudio.gh" target="_blank" rel="noopener" aria-label="Refyne on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a></li>
+      <li><a class="icon" href="https://www.tiktok.com/@refynestudio.gh" target="_blank" rel="noopener" aria-label="Refyne on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+      <li><a class="handle" href="https://www.instagram.com/refynestudio.gh" target="_blank" rel="noopener">@refynestudio.gh</a></li>
     </ul>
     <p class="legal">© 2026 Refyne · Hilary Osei-Okrah, Founder &amp; Creative Director · Accra, Ghana</p>
   </div>

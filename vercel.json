@@ -1,5 +1,8 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/", "destination": "/coming-soon", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/images/(.*)",
